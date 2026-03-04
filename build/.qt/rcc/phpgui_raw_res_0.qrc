@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/com/phpgui/">
+    <file alias="assets/logo.png">/home/techxero/xwork/phpgui/assets/logo.png</file>
+  </qresource>
+</RCC>
+

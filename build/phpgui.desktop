@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Mini PHP Server GUI
+GenericName=Local PHP Server
+Comment=Test your PHP project locally with ease
+Exec=phpgui
+Icon=/home/techxero/xwork/phpgui/build/phpgui.png
+Terminal=false
+Type=Application
+Categories=Development;WebDevelopment;
+Keywords=php;server;development;web;local;
+StartupWMClass=phpgui

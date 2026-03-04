@@ -1,0 +1,5 @@
+module com.phpgui
+typeinfo phpgui.qmltypes
+prefer :/com/phpgui/
+depends QtQuick
+

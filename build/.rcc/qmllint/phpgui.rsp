@@ -1,0 +1,16 @@
+--bare
+-I
+/home/techxero/xwork/phpgui/build
+-I
+/home/techxero/xwork/phpgui/build/com/phpgui
+-I
+/home/techxero/xwork/phpgui/build
+-I
+/usr/lib/qt6/qml
+--resource
+/home/techxero/xwork/phpgui/build/.qt/rcc/qmake_com_phpgui.qrc
+--resource
+/home/techxero/xwork/phpgui/build/.qt/rcc/phpgui_raw_qml_0.qrc
+--resource
+/home/techxero/xwork/phpgui/build/.qt/rcc/phpgui_raw_res_0.qrc
+/home/techxero/xwork/phpgui/qml/main.qml

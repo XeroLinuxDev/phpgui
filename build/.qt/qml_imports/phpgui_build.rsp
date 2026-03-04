@@ -1,0 +1,15 @@
+-rootPath
+/home/techxero/xwork/phpgui
+-cmake-output
+-output-file
+/home/techxero/xwork/phpgui/build/.qt/qml_imports/phpgui_build.cmake
+-importPath
+/home/techxero/xwork/phpgui/build
+-importPath
+/home/techxero/xwork/phpgui/build/com/phpgui
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/techxero/xwork/phpgui/build/.qt/rcc/qmake_com_phpgui.qrc
+/home/techxero/xwork/phpgui/build/.qt/rcc/phpgui_raw_qml_0.qrc
+/home/techxero/xwork/phpgui/build/.qt/rcc/phpgui_raw_res_0.qrc

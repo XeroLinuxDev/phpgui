@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_phpgui_raw_qml_0.cpp"
+  ".qt/rcc/qrc_phpgui_raw_res_0.cpp"
+  ".qt/rcc/qrc_qmake_com_phpgui.cpp"
+  ".rcc/qmlcache/phpgui_qml/main_qml.cpp"
+  ".rcc/qmlcache/phpgui_qml/main_qml.cpp.aotstats"
+  ".rcc/qmlcache/phpgui_qmlcache_loader.cpp"
+  "CMakeFiles/phpgui.dir/link.d"
+  "CMakeFiles/phpgui_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/phpgui_autogen.dir/ParseCache.txt"
+  "phpgui_autogen"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_phpgui_raw_qml_0.cpp.o"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_phpgui_raw_qml_0.cpp.o.d"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_phpgui_raw_res_0.cpp.o"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_phpgui_raw_res_0.cpp.o.d"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_qmake_com_phpgui.cpp.o"
+  "CMakeFiles/phpgui.dir/build/.qt/rcc/qrc_qmake_com_phpgui.cpp.o.d"
+  "CMakeFiles/phpgui.dir/build/.rcc/qmlcache/phpgui_qml/main_qml.cpp.o"
+  "CMakeFiles/phpgui.dir/build/.rcc/qmlcache/phpgui_qml/main_qml.cpp.o.d"
+  "CMakeFiles/phpgui.dir/build/.rcc/qmlcache/phpgui_qmlcache_loader.cpp.o"
+  "CMakeFiles/phpgui.dir/build/.rcc/qmlcache/phpgui_qmlcache_loader.cpp.o.d"
+  "CMakeFiles/phpgui.dir/phpgui_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/phpgui.dir/phpgui_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/phpgui.dir/phpgui_qmltyperegistrations.cpp.o"
+  "CMakeFiles/phpgui.dir/phpgui_qmltyperegistrations.cpp.o.d"
+  "CMakeFiles/phpgui.dir/src/main.cpp.o"
+  "CMakeFiles/phpgui.dir/src/main.cpp.o.d"
+  "CMakeFiles/phpgui.dir/src/servermanager.cpp.o"
+  "CMakeFiles/phpgui.dir/src/servermanager.cpp.o.d"
+  "com/phpgui/phpgui.qmltypes"
+  "meta_types/phpgui_json_file_list.txt"
+  "meta_types/phpgui_json_file_list.txt.timestamp"
+  "meta_types/qt6phpgui_metatypes.json"
+  "meta_types/qt6phpgui_metatypes.json.gen"
+  "phpgui"
+  "phpgui.pdb"
+  "phpgui_qmltyperegistrations.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/phpgui.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

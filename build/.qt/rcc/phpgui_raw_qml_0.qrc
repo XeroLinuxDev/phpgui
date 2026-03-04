@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/com/phpgui/">
+    <file alias="qml/main.qml">/home/techxero/xwork/phpgui/qml/main.qml</file>
+  </qresource>
+</RCC>
+

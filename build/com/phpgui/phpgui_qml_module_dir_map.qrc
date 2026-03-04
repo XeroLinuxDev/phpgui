@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/com/phpgui">/home/techxero/xwork/phpgui/build/com/phpgui</file>
+
+  </qresource>
+</RCC>

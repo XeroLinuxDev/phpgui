@@ -1,0 +1,1 @@
+/home/techxero/xwork/phpgui/build/phpgui_autogen/include/../UVLADIE3JM/moc_servermanager.cpp.json
