@@ -5,7 +5,7 @@ pkgver=0.1.0
 pkgrel=1
 pkgdesc="Mini PHP Server GUI — Test your PHP project locally with ease"
 arch=('x86_64')
-url="https://github.com/techxero/phpgui"
+url="https://github.com/XeroLinuxDev/phpgui"
 license=('MIT')
 
 depends=(
