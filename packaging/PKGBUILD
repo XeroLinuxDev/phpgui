@@ -1,11 +1,11 @@
 # Maintainer: techxero <techxero@xerolinux.xyz>
 
 pkgname=phpgui
-pkgver=0.1.1
+pkgver=0.1.2
 pkgrel=1
 pkgdesc="Mini PHP Server GUI — Test your PHP project locally with ease"
 arch=('x86_64')
-url="https://github.com/XeroLinuxDev/phpgui"
+url="https://github.com/XeroLinux/phpgui"
 license=('MIT')
 
 depends=(
